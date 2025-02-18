@@ -1,0 +1,650 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+header {
+    height: 100vh;
+    width: 100%;
+    background-image: url(../assests/banner-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    border-bottom-right-radius: 150px;
+    border-bottom-left-radius: 150px;
+}
+
+
+/*-------------------------------- nav-start--+-media-query------------------------- */
+nav {
+    height: 90px;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 30px;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+nav .logo {
+    cursor: pointer;
+    padding-right: 40px;
+}
+
+
+nav ul {
+    display: flex;
+    gap: 30px;
+    color: white;
+    list-style: none;
+
+
+}
+
+nav a {
+    color: white;
+    font-weight: lighter;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 5px 5px;
+}
+
+.h-hover {
+
+    border: 1px transparent;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.39);
+    padding: 5px 5px;
+
+}
+
+nav a:hover {
+
+    border: 1px transparent;
+    border-radius: 10px;
+    background-color: rgba(255, 255, 255, 0.178);
+    transition: 0.5s;
+    padding: 5px 5px;
+
+}
+
+nav button {
+    border: 1px solid transparent;
+    padding: 10px 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    background-color: rgb(226, 93, 93);
+    cursor: pointer;
+    color: white;
+    transition: 0.6s;
+}
+
+nav button:hover {
+    background-color: rgba(255, 255, 255, 0.945);
+    color: rgb(0, 0, 0);
+}
+
+
+
+@media (max-width:945px) {
+
+    nav ul {
+        gap: 20px;
+    }
+}
+
+
+@media (max-width:824px) {
+
+    nav ul {
+        padding-left: 50px;
+    }
+
+    nav button {
+        display: none;
+    }
+}
+
+@media (max-width:715px) {
+
+    nav ul {
+        display: none;
+    }
+
+    nav button {
+        display: block;
+
+    }
+
+    nav {
+        justify-content: space-between;
+    }
+}
+
+@media (max-width:380px) {
+
+    nav .logo img {
+        width: 150px;
+    }
+
+}
+
+/*-------------------------------- nav-end--+-media-query------------------------- */
+
+/*------------------------- con-1-start-text-and-image-+media-query ----------------------*/
+
+
+.con-1 {
+    height: 90vh;
+    width: 100%;
+    display: flex;
+
+
+
+}
+
+/* ------text-1-start */
+.text-1 {
+    height: 80vh;
+    width: 60%;
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+}
+
+
+.txt-1 {
+    align-self: center;
+    justify-content: center;
+}
+
+.text-1 h1 {
+    font-size: 50px;
+    padding: 6px;
+}
+
+.text-1 h2 {
+    font-size: 30px;
+    padding: 6px;
+}
+
+.text-1 p {
+    font-size: 15px;
+    padding-left: 10px;
+}
+
+.text-1 button {
+    border: 1px solid transparent;
+    padding-right: 5px;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: rgb(226, 93, 93);
+    cursor: pointer;
+    color: white;
+    transition: 0.6s;
+    margin-top: 10px;
+
+
+}
+
+.text-1 button:hover {
+    background-color: rgba(7, 130, 201, 0.945);
+    color: rgb(255, 255, 255);
+}
+
+.se-1 input[type="search"] {
+
+    border-radius: 5px;
+    padding: 10px 10px;
+}
+
+/* ---------------text-1-end---------- */
+/* ----------------card-start---------------- */
+.card-h {
+    width: 50%;
+    height: 80vh;
+    display: grid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    width: 254px;
+    height: 300px;
+    background: rgba(211, 211, 211, 0.199);
+    position: absolute;
+    transition: .3s ease-in-out;
+    cursor: pointer;
+    box-shadow: 0px 0px 30px -10px rgba(0, 0, 0, 0.3);
+}
+
+
+#c1 {
+    background: #000;
+}
+
+#c2 {
+    background: #0bbe47;
+}
+
+#c3 {
+    background: #1058aa;
+}
+
+
+.card-h:hover #c1 {
+    transform: translateX(-100px) rotate(-40deg);
+}
+
+.card-h:hover #c2 {
+    transform: translateX(-50px) rotate(-30deg);
+}
+
+.card-h:hover #c3 {
+    transform: translateX(0) rotate(-20deg);
+}
+
+
+
+#c1:hover {
+    transform: translateX(-150px) rotate(0deg) !important;
+}
+
+#c2:hover {
+    transform: translateX(-100px) rotate(0deg) !important;
+}
+
+#c3:hover {
+    transform: translateX(-50px) rotate(0deg) !important;
+}
+
+/* ----------------card-end---------------- */
+/* ---------------text-1----card---media-query-start---------- */
+
+@media (max-width:1089px) {
+
+    .text-1 {
+        padding-right: 40px;
+    }
+
+
+}
+
+@media (max-width:996px) {
+    .card {
+
+        margin-bottom: 50px;
+    }
+
+}
+
+@media (max-width:590px) {
+
+
+    .card-h {
+        max-width: 100%;
+
+    }
+}
+
+@media (max-width:409px) {
+
+    .card-h {
+        max-width: 100%;
+        padding-top: 60px;
+    }
+}
+
+
+
+@media (max-width:995px) {
+
+    .con-1 {
+
+        flex-direction: column;
+    }
+
+    .text-1 {
+        height: 80vh;
+        width: 100%;
+        display: flex;
+        text-align: center;
+
+    }
+
+    .text-1 h1 {
+        padding: 1px;
+    }
+
+    .text-1 h2 {
+        padding: 1px;
+    }
+
+    .card-h {
+        height: 80vh;
+        width: 100%;
+
+
+    }
+
+}
+
+@media (max-width:563px) {
+
+    .se-1 input[type="search"] {
+
+        padding: 5px 5px;
+        font-size: 10px;
+    }
+
+    .text-1 button {
+        font-size: 10px;
+    }
+
+    .text-1 {
+
+        padding: 0px 20px;
+        flex-wrap: wrap;
+    }
+
+    .text-1 h1 {
+        font-size: 40px;
+    }
+
+    .text-1 h2 {
+        font-size: 25px;
+    }
+
+}
+
+@media (max-width:530px) {
+
+    .card {
+
+        width: 220px;
+        height: 250px;
+
+    }
+
+    .card img {
+
+        width: 220px;
+        height: 250px;
+
+    }
+
+}
+
+
+
+@media (max-width:390px) {
+
+
+
+    header {
+        height: auto;
+        width: 100%;
+        border-bottom-right-radius: 80px;
+        border-bottom-left-radius: 80px;
+    }
+
+    .card-h {
+        padding-bottom: 80px;
+
+    }
+
+    .card {
+
+        width: 200px;
+        height: 225px;
+
+    }
+
+    .card img {
+
+        width: 200px;
+        height: 225px;
+
+    }
+
+}
+
+
+/* ---------------text-1----card---media-query-start---------- */
+
+/*------------------------- con-1-start-text-and-image-+media-query ----------------------*/
+/* -----------------------con-2-start--=media-query--------- */
+.con-2 {
+
+    max-width: 100%;
+    flex-wrap: wrap;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 30px;
+
+}
+
+
+.cr-1 {
+    height: 200px;
+    width: 350px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid transparent;
+    box-shadow: 0 0 10px 3px rgb(73, 73, 73);
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+
+.cr-1 .c-image {
+    border-radius: 80px;
+    padding: 15px 20px;
+    background: #1e8de7;
+}
+
+.cr-1 .c-image:hover {
+    background-color: rgb(226, 93, 93);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cr-1 h1 {
+
+    font-family: sans-serif;
+    font-weight: lighter;
+    color: rgb(0, 0, 0);
+    padding-top: 15px;
+}
+
+
+@media (max-width:429px) {
+    .cr-1 {
+        height: 180px;
+        width: 300px;
+    }
+}
+
+
+/* -----------------------con-2-start--=media-query--------- */
+
+/* -----------------------con-3.t-start--+-media-query--------- */
+
+.con-3 {
+    max-width: 100%;
+}
+
+.c-text {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 30px;
+    gap: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: lighter;
+    padding-bottom: 20px;
+
+}
+
+.c-text h1 {
+    color: rgb(226, 93, 93);
+    font-size: 25px;
+}
+
+.c-text h2 {
+
+    font-size: 40px;
+}
+
+
+.t-card {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px;
+
+}
+
+
+
+.t-cr1 {
+    max-width: 100%;
+    background-color: #1e8de7;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    border-radius: 20px;
+
+
+}
+
+
+.t-cr1 h1 {
+    text-align: center;
+    padding-top: 10px;
+    color: white;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.t-cr1 img {
+    border-radius: 20px;
+    padding-top: 15px;
+
+}
+
+/* -----------------------con-3.t-end--+-media-query--------- */
+
+
+/* ----------------con-4-start------media-query-- */
+.con-4 {
+    max-width: 100%;
+    padding-top: 50px;
+    padding-bottom: 100px;
+}
+
+.b-text {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    padding: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+.txt {
+    align-self: center;
+}
+
+.txt h1 {
+    color: rgb(226, 93, 93);
+    font-size: 25px;
+}
+
+.txt h2 {
+
+    font-size: 40px;
+}
+
+
+
+.b-card {
+
+    max-width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+
+}
+
+.b-cr-1 {
+    max-width: 300px;
+    border: #000 1px transparent;
+    border-radius: 10px;
+    background-color: rgb(196, 196, 196);
+}
+
+
+.b-card img {
+    border-radius: 10px;
+}
+
+.txt-b-1 {
+    padding: 0px 20px;
+}
+
+.b-card h1 {
+    color: grey;
+    font-size: 15px;
+
+
+}
+
+.b-card h2 {
+
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+
+/* ----------------con-4-end------media-query-- */
+
+
+
+
+
+
+
+
+
+
+footer {
+    height: 200px;
+    width: 100%;
+    background-color: #1e8de7;
+    display: flex;
+    justify-content: center;
+   text-align: center;
+   align-items: center;
+   border-top-right-radius: 50px;
+   border-top-left-radius: 50px;
+}
+
+.f-text{
+    font-size: 10px
+  
+
+
+}
